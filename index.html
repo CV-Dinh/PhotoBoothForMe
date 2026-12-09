@@ -71,24 +71,36 @@
             background-repeat: repeat-y;
         }
 
-        /* Cartoon Character Frame Themes */
-        .theme-kawaii-bear {
-            background: linear-gradient(180deg, #fff5eb 0%, #fde6d2 100%);
-            background-image: radial-gradient(#f5c7a3 1.5px, transparent 1.5px), linear-gradient(180deg, #fff5eb 0%, #fde6d2 100%);
-            background-size: 18px 18px, 100% 100%;
+        /* Polka Dot Frame Themes */
+        .theme-dots-milk {
+            background-color: #ffffff;
+            background-image: radial-gradient(#f43f5e 2.4px, transparent 2.4px);
+            background-size: 18px 18px;
         }
-        .theme-space-cat {
-            background: radial-gradient(circle at 20% 20%, #262b5c 0%, #111536 65%, #090b1f 100%);
+        .theme-dots-noir {
+            background-color: #111114;
+            background-image: radial-gradient(#facc15 2.3px, transparent 2.3px);
+            background-size: 18px 18px;
         }
-        .theme-dino-pals {
-            background: linear-gradient(180deg, #e8f8ed 0%, #c8edd4 100%);
-            background-image: radial-gradient(#97d6ac 1.6px, transparent 1.6px), linear-gradient(180deg, #e8f8ed 0%, #c8edd4 100%);
-            background-size: 20px 20px, 100% 100%;
+        .theme-dots-blush {
+            background-color: #ffe4ec;
+            background-image: radial-gradient(#ffffff 3px, transparent 3px);
+            background-size: 18px 18px;
         }
-        .theme-frog-berry {
-            background: linear-gradient(180deg, #ffe8ee 0%, #ffd0dc 100%);
-            background-image: radial-gradient(#f7a3b8 1.5px, transparent 1.5px), linear-gradient(180deg, #ffe8ee 0%, #ffd0dc 100%);
-            background-size: 16px 16px, 100% 100%;
+        .theme-dots-matcha {
+            background-color: #e4f5e8;
+            background-image: radial-gradient(#34a853 2.3px, transparent 2.3px);
+            background-size: 18px 18px;
+        }
+        .theme-dots-butter {
+            background-color: #fef3c7;
+            background-image: radial-gradient(#f97316 2.3px, transparent 2.3px);
+            background-size: 18px 18px;
+        }
+        .theme-dots-sky {
+            background-color: #e0f2fe;
+            background-image: radial-gradient(#3b82f6 2.3px, transparent 2.3px);
+            background-size: 18px 18px;
         }
     </style>
 </head>
@@ -332,28 +344,35 @@
                     </div>
                 </div>
 
-                <!-- Cartoon Character Frames -->
+                <!-- Polka Dot Frames -->
                 <div>
                     <div class="flex items-center justify-between mb-2">
-                        <label class="block text-[11px] font-semibold uppercase tracking-wider text-rose-400">Cartoon Character Frames</label>
-                        <span class="text-[10px] text-zinc-500">Illustrated</span>
+                        <label class="block text-[11px] font-semibold uppercase tracking-wider text-rose-400">Polka Dot Frames</label>
                     </div>
-                    <div class="grid grid-cols-4 gap-2" id="cartoon-theme-selector">
-                        <button type="button" data-theme="kawaii-bear" class="theme-btn flex flex-col items-center gap-1 p-2 rounded-xl border border-zinc-800 bg-zinc-950 hover:border-zinc-600 active:scale-95 transition">
-                            <span class="w-7 h-7 rounded-lg bg-[#fde6d2] border border-amber-800/30 flex items-center justify-center text-base leading-none">🐻</span>
-                            <span class="text-[10px] font-medium text-zinc-300 truncate w-full text-center">Bear &amp; Bunny</span>
+                    <div class="grid grid-cols-6 gap-2" id="dotted-theme-selector">
+                        <button type="button" data-theme="dots-milk" class="theme-btn flex flex-col items-center gap-1 p-1.5 rounded-xl border-2 border-rose-500 bg-zinc-950 active:scale-95 transition">
+                            <span class="w-6 h-6 rounded-full theme-dots-milk border border-zinc-300"></span>
+                            <span class="text-[10px] font-medium text-zinc-300 truncate w-full text-center">Cherry</span>
                         </button>
-                        <button type="button" data-theme="space-cat" class="theme-btn flex flex-col items-center gap-1 p-2 rounded-xl border border-zinc-800 bg-zinc-950 hover:border-zinc-600 active:scale-95 transition">
-                            <span class="w-7 h-7 rounded-lg bg-[#161b40] border border-indigo-400/40 flex items-center justify-center text-base leading-none">🐱</span>
-                            <span class="text-[10px] font-medium text-zinc-300 truncate w-full text-center">Space Cat</span>
+                        <button type="button" data-theme="dots-blush" class="theme-btn flex flex-col items-center gap-1 p-1.5 rounded-xl border border-zinc-800 bg-zinc-950 hover:border-zinc-600 active:scale-95 transition">
+                            <span class="w-6 h-6 rounded-full theme-dots-blush border border-rose-300"></span>
+                            <span class="text-[10px] font-medium text-zinc-300 truncate w-full text-center">Snow</span>
                         </button>
-                        <button type="button" data-theme="dino-pals" class="theme-btn flex flex-col items-center gap-1 p-2 rounded-xl border border-zinc-800 bg-zinc-950 hover:border-zinc-600 active:scale-95 transition">
-                            <span class="w-7 h-7 rounded-lg bg-[#c8edd4] border border-emerald-700/30 flex items-center justify-center text-base leading-none">🦖</span>
-                            <span class="text-[10px] font-medium text-zinc-300 truncate w-full text-center">Dino Pals</span>
+                        <button type="button" data-theme="dots-noir" class="theme-btn flex flex-col items-center gap-1 p-1.5 rounded-xl border border-zinc-800 bg-zinc-950 hover:border-zinc-600 active:scale-95 transition">
+                            <span class="w-6 h-6 rounded-full theme-dots-noir border border-zinc-600"></span>
+                            <span class="text-[10px] font-medium text-zinc-300 truncate w-full text-center">Gold</span>
                         </button>
-                        <button type="button" data-theme="frog-berry" class="theme-btn flex flex-col items-center gap-1 p-2 rounded-xl border border-zinc-800 bg-zinc-950 hover:border-zinc-600 active:scale-95 transition">
-                            <span class="w-7 h-7 rounded-lg bg-[#ffd0dc] border border-rose-500/30 flex items-center justify-center text-base leading-none">🐸</span>
-                            <span class="text-[10px] font-medium text-zinc-300 truncate w-full text-center">Frog &amp; Berry</span>
+                        <button type="button" data-theme="dots-matcha" class="theme-btn flex flex-col items-center gap-1 p-1.5 rounded-xl border border-zinc-800 bg-zinc-950 hover:border-zinc-600 active:scale-95 transition">
+                            <span class="w-6 h-6 rounded-full theme-dots-matcha border border-emerald-400"></span>
+                            <span class="text-[10px] font-medium text-zinc-300 truncate w-full text-center">Matcha</span>
+                        </button>
+                        <button type="button" data-theme="dots-butter" class="theme-btn flex flex-col items-center gap-1 p-1.5 rounded-xl border border-zinc-800 bg-zinc-950 hover:border-zinc-600 active:scale-95 transition">
+                            <span class="w-6 h-6 rounded-full theme-dots-butter border border-amber-400"></span>
+                            <span class="text-[10px] font-medium text-zinc-300 truncate w-full text-center">Peach</span>
+                        </button>
+                        <button type="button" data-theme="dots-sky" class="theme-btn flex flex-col items-center gap-1 p-1.5 rounded-xl border border-zinc-800 bg-zinc-950 hover:border-zinc-600 active:scale-95 transition">
+                            <span class="w-6 h-6 rounded-full theme-dots-sky border border-sky-400"></span>
+                            <span class="text-[10px] font-medium text-zinc-300 truncate w-full text-center">Sky</span>
                         </button>
                     </div>
                 </div>
@@ -362,7 +381,7 @@
                 <div>
                     <label class="block text-[11px] font-semibold uppercase tracking-wider text-zinc-400 mb-2">Classic Frames</label>
                     <div class="grid grid-cols-6 gap-2" id="theme-selector">
-                        <button type="button" data-theme="classic-white" class="theme-btn group flex flex-col items-center gap-1 p-1.5 rounded-xl border-2 border-rose-500 bg-zinc-950 active:scale-95 transition">
+                        <button type="button" data-theme="classic-white" class="theme-btn group flex flex-col items-center gap-1 p-1.5 rounded-xl border border-zinc-800 bg-zinc-950 hover:border-zinc-600 active:scale-95 transition">
                             <span class="w-6 h-6 rounded-full bg-white border border-zinc-300 shadow-inner"></span>
                             <span class="text-[10px] font-medium text-zinc-300">White</span>
                         </button>
@@ -438,44 +457,9 @@
                         </div>
                     </div>
 
-                    <!-- Illustrated Cartoon Character Stamps -->
-                    <div class="grid grid-cols-5 sm:grid-cols-9 gap-1.5 mb-2" id="buddy-palette">
-                        <button type="button" data-buddy="bear" class="buddy-add-btn py-1.5 px-1 rounded-xl bg-zinc-950 hover:bg-zinc-800 active:scale-90 border border-zinc-800 flex flex-col items-center gap-0.5 transition">
-                            <span class="text-base leading-none">🐻</span>
-                            <span class="text-[9px] text-zinc-400 font-medium">Bear</span>
-                        </button>
-                        <button type="button" data-buddy="bunny" class="buddy-add-btn py-1.5 px-1 rounded-xl bg-zinc-950 hover:bg-zinc-800 active:scale-90 border border-zinc-800 flex flex-col items-center gap-0.5 transition">
-                            <span class="text-base leading-none">🐰</span>
-                            <span class="text-[9px] text-zinc-400 font-medium">Bunny</span>
-                        </button>
-                        <button type="button" data-buddy="astrocat" class="buddy-add-btn py-1.5 px-1 rounded-xl bg-zinc-950 hover:bg-zinc-800 active:scale-90 border border-zinc-800 flex flex-col items-center gap-0.5 transition">
-                            <span class="text-base leading-none">🐱</span>
-                            <span class="text-[9px] text-zinc-400 font-medium">Astro</span>
-                        </button>
-                        <button type="button" data-buddy="dino" class="buddy-add-btn py-1.5 px-1 rounded-xl bg-zinc-950 hover:bg-zinc-800 active:scale-90 border border-zinc-800 flex flex-col items-center gap-0.5 transition">
-                            <span class="text-base leading-none">🦖</span>
-                            <span class="text-[9px] text-zinc-400 font-medium">Dino</span>
-                        </button>
-                        <button type="button" data-buddy="frog" class="buddy-add-btn py-1.5 px-1 rounded-xl bg-zinc-950 hover:bg-zinc-800 active:scale-90 border border-zinc-800 flex flex-col items-center gap-0.5 transition">
-                            <span class="text-base leading-none">🐸</span>
-                            <span class="text-[9px] text-zinc-400 font-medium">Frog</span>
-                        </button>
-                        <button type="button" data-buddy="shiba" class="buddy-add-btn py-1.5 px-1 rounded-xl bg-zinc-950 hover:bg-zinc-800 active:scale-90 border border-zinc-800 flex flex-col items-center gap-0.5 transition">
-                            <span class="text-base leading-none">🐶</span>
-                            <span class="text-[9px] text-zinc-400 font-medium">Shiba</span>
-                        </button>
-                        <button type="button" data-buddy="cloud" class="buddy-add-btn py-1.5 px-1 rounded-xl bg-zinc-950 hover:bg-zinc-800 active:scale-90 border border-zinc-800 flex flex-col items-center gap-0.5 transition">
-                            <span class="text-base leading-none">☁️</span>
-                            <span class="text-[9px] text-zinc-400 font-medium">Cloud</span>
-                        </button>
-                        <button type="button" data-buddy="kitty" class="buddy-add-btn py-1.5 px-1 rounded-xl bg-zinc-950 hover:bg-zinc-800 active:scale-90 border border-zinc-800 flex flex-col items-center gap-0.5 transition">
-                            <span class="text-base leading-none">🎀</span>
-                            <span class="text-[9px] text-zinc-400 font-medium">Kitty</span>
-                        </button>
-                        <button type="button" data-buddy="ghost" class="buddy-add-btn py-1.5 px-1 rounded-xl bg-zinc-950 hover:bg-zinc-800 active:scale-90 border border-zinc-800 flex flex-col items-center gap-0.5 transition">
-                            <span class="text-base leading-none">👻</span>
-                            <span class="text-[9px] text-zinc-400 font-medium">Boo</span>
-                        </button>
+                    <!-- Default Kawaii Character Roster -->
+                    <div class="grid grid-cols-5 gap-1.5 mb-2" id="buddy-palette">
+                        <!-- Populated dynamically with the 9 kawaii character stickers -->
                     </div>
                     <!-- Emoji Stickers -->
                     <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" id="sticker-palette">
@@ -503,9 +487,6 @@
                     <!-- Left & Right Film Sprocket Overlays (Visible only on 35mm theme) -->
                     <div id="sprocket-left" class="hidden absolute top-2 bottom-2 left-1 w-2.5 film-sprockets opacity-85 pointer-events-none z-20"></div>
                     <div id="sprocket-right" class="hidden absolute top-2 bottom-2 right-1 w-2.5 film-sprockets opacity-85 pointer-events-none z-20"></div>
-
-                    <!-- Cartoon Character Frame Artwork Layer (Top Header, Corner Paws, Footer Mascots) -->
-                    <div id="strip-cartoon-art" class="pointer-events-none"></div>
 
                     <!-- Strip Photo Slots Grid -->
                     <div id="strip-photos-grid" class="relative z-10 grid grid-cols-1 gap-2.5">
@@ -567,7 +548,7 @@
                 soundEnabled: true,
                 isCapturingSequence: false,
                 layout: 'strip',                  // 'strip' (1x4) or 'grid' (2x2)
-                theme: 'classic-white',
+                theme: 'dots-milk',
                 caption: 'Besties Forever ✨',
                 dateText: '',
                 showDate: true,
@@ -590,278 +571,245 @@
 
             // Predefined anchor positions around the frame borders
             const STICKER_ANCHORS = [
-                { x: 6, y: 3, rot: -14 },
-                { x: 84, y: 5, rot: 12 },
-                { x: 4, y: 28, rot: -10 },
-                { x: 86, y: 33, rot: 15 },
-                { x: 5, y: 56, rot: 12 },
-                { x: 85, y: 61, rot: -12 },
-                { x: 7, y: 84, rot: -8 },
-                { x: 83, y: 86, rot: 10 },
-                { x: 14, y: 92, rot: -6 },
-                { x: 78, y: 92, rot: 8 }
+                { x: 10, y: 6, rot: -14 },
+                { x: 88, y: 8, rot: 12 },
+                { x: 8, y: 30, rot: -10 },
+                { x: 90, y: 35, rot: 15 },
+                { x: 9, y: 58, rot: 12 },
+                { x: 89, y: 63, rot: -12 },
+                { x: 11, y: 84, rot: -8 },
+                { x: 87, y: 86, rot: 10 },
+                { x: 16, y: 92, rot: -6 },
+                { x: 80, y: 92, rot: 8 }
             ];
 
             // ==========================================
-            // 1B. VECTOR CARTOON ARTWORK DEFINITIONS
+            // 1B. POLKA DOT FRAME & 9 KAWAII STICKER DEFINITIONS
             // ==========================================
-            const CARTOON_THEME_ART = {
-                'kawaii-bear': {
-                    topSvg: `<svg viewBox="0 0 240 66" class="w-full h-auto block overflow-visible">
-                        <!-- Left Kawaii Bear Peeking -->
-                        <circle cx="52" cy="24" r="11" fill="#b87a4b" stroke="#5c361a" stroke-width="2.5"/>
-                        <circle cx="52" cy="24" r="5.5" fill="#f5c6a5"/>
-                        <circle cx="94" cy="24" r="11" fill="#b87a4b" stroke="#5c361a" stroke-width="2.5"/>
-                        <circle cx="94" cy="24" r="5.5" fill="#f5c6a5"/>
-                        <ellipse cx="73" cy="43" rx="27" ry="22" fill="#c98a5b" stroke="#5c361a" stroke-width="2.5"/>
-                        <ellipse cx="73" cy="48" rx="11" ry="8.5" fill="#fff3e6"/>
-                        <circle cx="62" cy="40" r="2.7" fill="#3b200d"/>
-                        <circle cx="84" cy="40" r="2.7" fill="#3b200d"/>
-                        <circle cx="63" cy="39" r="0.9" fill="#ffffff"/>
-                        <circle cx="85" cy="39" r="0.9" fill="#ffffff"/>
-                        <ellipse cx="73" cy="45.5" rx="3.2" ry="2.2" fill="#3b200d"/>
-                        <path d="M69 49.5 Q73 53 77 49.5" fill="none" stroke="#3b200d" stroke-width="2" stroke-linecap="round"/>
-                        <ellipse cx="56" cy="46" rx="4" ry="2.3" fill="#ff9eb5" opacity="0.8"/>
-                        <ellipse cx="90" cy="46" rx="4" ry="2.3" fill="#ff9eb5" opacity="0.8"/>
-                        <!-- Right Kawaii Bunny Peeking -->
-                        <ellipse cx="154" cy="17" rx="7" ry="17" transform="rotate(-10 154 17)" fill="#ffffff" stroke="#5c361a" stroke-width="2.5"/>
-                        <ellipse cx="154" cy="18" rx="3.2" ry="11" transform="rotate(-10 154 18)" fill="#ffb5c8"/>
-                        <ellipse cx="182" cy="17" rx="7" ry="17" transform="rotate(10 182 17)" fill="#ffffff" stroke="#5c361a" stroke-width="2.5"/>
-                        <ellipse cx="182" cy="18" rx="3.2" ry="11" transform="rotate(10 182 18)" fill="#ffb5c8"/>
-                        <ellipse cx="168" cy="44" rx="25" ry="20" fill="#ffffff" stroke="#5c361a" stroke-width="2.5"/>
-                        <circle cx="158" cy="41" r="2.6" fill="#3b200d"/>
-                        <circle cx="178" cy="41" r="2.6" fill="#3b200d"/>
-                        <path d="M165 46 L168 48.5 L171 46" fill="none" stroke="#ff7aa2" stroke-width="2" stroke-linecap="round"/>
-                        <ellipse cx="152" cy="46" rx="3.8" ry="2.2" fill="#ff9eb5" opacity="0.85"/>
-                        <ellipse cx="184" cy="46" rx="3.8" ry="2.2" fill="#ff9eb5" opacity="0.85"/>
-                        <!-- Cute Paws gripping top edge -->
-                        <ellipse cx="54" cy="62" rx="7" ry="4.5" fill="#c98a5b" stroke="#5c361a" stroke-width="2"/>
-                        <ellipse cx="92" cy="62" rx="7" ry="4.5" fill="#c98a5b" stroke="#5c361a" stroke-width="2"/>
-                        <ellipse cx="150" cy="62" rx="7" ry="4.5" fill="#ffffff" stroke="#5c361a" stroke-width="2"/>
-                        <ellipse cx="186" cy="62" rx="7" ry="4.5" fill="#ffffff" stroke="#5c361a" stroke-width="2"/>
-                        <!-- Floating Hearts -->
-                        <path d="M120 26 C120 22 114 22 114 26 C114 30 120 34 120 34 C120 34 126 30 126 26 C126 22 120 22 120 26 Z" fill="#ff6b95"/>
-                    </svg>`,
-                    bottomSvg: `<svg viewBox="0 0 240 42" class="w-full h-auto block">
-                        <path d="M24 18 L27 11 L30 18 L37 21 L30 24 L27 31 L24 24 L17 21 Z" fill="#f59e0b"/>
-                        <path d="M210 14 C210 10 204 10 204 14 C204 18 210 22 210 22 C210 22 216 18 216 14 C216 10 210 10 210 14 Z" fill="#ff6b95"/>
-                        <!-- Mini Peeking Bunny Ears at Bottom -->
-                        <ellipse cx="112" cy="34" rx="5" ry="12" transform="rotate(-12 112 34)" fill="#ffffff" stroke="#5c361a" stroke-width="2"/>
-                        <ellipse cx="128" cy="34" rx="5" ry="12" transform="rotate(12 128 34)" fill="#ffffff" stroke="#5c361a" stroke-width="2"/>
-                        <circle cx="120" cy="42" r="14" fill="#ffffff" stroke="#5c361a" stroke-width="2"/>
-                    </svg>`
-                },
-                'space-cat': {
-                    topSvg: `<svg viewBox="0 0 240 68" class="w-full h-auto block overflow-visible">
-                        <!-- Twinkling Stars & Planet -->
-                        <circle cx="28" cy="22" r="2.2" fill="#fde047"/>
-                        <circle cx="212" cy="18" r="2.5" fill="#fde047"/>
-                        <path d="M46 14 L48 9 L50 14 L55 16 L50 18 L48 23 L46 18 L41 16 Z" fill="#38bdf8"/>
-                        <!-- Saturn Planet on Right -->
-                        <circle cx="192" cy="34" r="12" fill="#f472b6" stroke="#fdf2f8" stroke-width="1.5"/>
-                        <ellipse cx="192" cy="34" rx="22" ry="5.5" transform="rotate(-20 192 34)" fill="none" stroke="#fde047" stroke-width="2.5"/>
-                        <!-- Astronaut Cat Center-Left -->
-                        <circle cx="112" cy="38" r="26" fill="#93c5fd" fill-opacity="0.28" stroke="#e0f2fe" stroke-width="2.5"/>
-                        <polygon points="94,26 98,12 108,22" fill="#fbbf24" stroke="#78350f" stroke-width="2"/>
-                        <polygon points="130,26 126,12 116,22" fill="#fbbf24" stroke="#78350f" stroke-width="2"/>
-                        <ellipse cx="112" cy="39" rx="19" ry="16" fill="#fef3c7" stroke="#78350f" stroke-width="2"/>
-                        <circle cx="104" cy="37" r="2.5" fill="#1e1b4b"/>
-                        <circle cx="120" cy="37" r="2.5" fill="#1e1b4b"/>
-                        <polygon points="110,41 114,41 112,43.5" fill="#fb7185"/>
-                        <path d="M108 45 Q112 48 116 45" fill="none" stroke="#78350f" stroke-width="1.8" stroke-linecap="round"/>
-                        <line x1="88" y1="38" x2="96" y2="39" stroke="#78350f" stroke-width="1.5"/>
-                        <line x1="128" y1="39" x2="136" y2="38" stroke="#78350f" stroke-width="1.5"/>
-                        <!-- Helmet Rim -->
-                        <rect x="93" y="56" width="38" height="7" rx="3.5" fill="#f8fafc" stroke="#64748b" stroke-width="1.8"/>
-                    </svg>`,
-                    bottomSvg: `<svg viewBox="0 0 240 40" class="w-full h-auto block">
-                        <!-- Mini Rocket Ship -->
-                        <g transform="translate(26, 20) rotate(-35)">
-                            <path d="M-8 6 L0 -12 L8 6 Z" fill="#f43f5e" stroke="#fff" stroke-width="1.5"/>
-                            <circle cx="0" cy="-1" r="2.5" fill="#bae6fd"/>
-                            <path d="M-4 6 L0 13 L4 6 Z" fill="#facc15"/>
-                        </g>
-                        <path d="M212 12 L214 7 L216 12 L221 14 L216 16 L214 21 L212 16 L207 14 Z" fill="#fde047"/>
-                        <circle cx="185" cy="28" r="2" fill="#a5f3fc"/>
-                    </svg>`
-                },
-                'dino-pals': {
-                    topSvg: `<svg viewBox="0 0 240 66" class="w-full h-auto block overflow-visible">
-                        <!-- Cute Green T-Rex Peeking Top Center -->
-                        <path d="M98 18 L104 10 L110 17 L117 9 L123 17 L130 10 L135 19" fill="#fbbf24" stroke="#14532d" stroke-width="2" stroke-linejoin="round"/>
-                        <ellipse cx="117" cy="40" rx="28" ry="22" fill="#4ade80" stroke="#14532d" stroke-width="2.5"/>
-                        <circle cx="105" cy="36" r="3" fill="#14532d"/>
-                        <circle cx="129" cy="36" r="3" fill="#14532d"/>
-                        <circle cx="106" cy="35" r="1" fill="#ffffff"/>
-                        <circle cx="130" cy="35" r="1" fill="#ffffff"/>
-                        <ellipse cx="99" cy="43" rx="4" ry="2.2" fill="#fda4af"/>
-                        <ellipse cx="135" cy="43" rx="4" ry="2.2" fill="#fda4af"/>
-                        <path d="M109 45 Q117 51 125 45" fill="none" stroke="#14532d" stroke-width="2.2" stroke-linecap="round"/>
-                        <!-- Dino Claws Gripping Edge -->
-                        <ellipse cx="95" cy="61" rx="8" ry="5" fill="#4ade80" stroke="#14532d" stroke-width="2"/>
-                        <ellipse cx="139" cy="61" rx="8" ry="5" fill="#4ade80" stroke="#14532d" stroke-width="2"/>
-                        <!-- Spotted Dino Egg on Left -->
-                        <ellipse cx="44" cy="46" rx="13" ry="16" fill="#fef9c3" stroke="#14532d" stroke-width="2"/>
-                        <circle cx="40" cy="42" r="2.8" fill="#4ade80"/>
-                        <circle cx="49" cy="48" r="2.3" fill="#4ade80"/>
-                        <!-- Leaf on Right -->
-                        <path d="M186 46 Q198 30 210 44 Q198 54 186 46 Z" fill="#22c55e" stroke="#14532d" stroke-width="2"/>
-                    </svg>`,
-                    bottomSvg: `<svg viewBox="0 0 240 40" class="w-full h-auto block">
-                        <!-- Mini Orange Triceratops Peeking Bottom Right -->
-                        <ellipse cx="204" cy="34" rx="17" ry="13" fill="#fb923c" stroke="#7c2d12" stroke-width="2"/>
-                        <polygon points="192,24 186,15 198,21" fill="#fef3c7" stroke="#7c2d12" stroke-width="1.5"/>
-                        <polygon points="214,24 220,15 209,21" fill="#fef3c7" stroke="#7c2d12" stroke-width="1.5"/>
-                        <circle cx="198" cy="31" r="2" fill="#431407"/>
-                        <circle cx="210" cy="31" r="2" fill="#431407"/>
-                        <!-- Footprints on Left -->
-                        <circle cx="26" cy="24" r="3.5" fill="#16a34a" opacity="0.6"/>
-                        <circle cx="38" cy="16" r="3.5" fill="#16a34a" opacity="0.6"/>
-                    </svg>`
-                },
-                'frog-berry': {
-                    topSvg: `<svg viewBox="0 0 240 66" class="w-full h-auto block overflow-visible">
-                        <!-- Cute Frog Head Center -->
-                        <circle cx="101" cy="24" r="11" fill="#86efac" stroke="#14532d" stroke-width="2.5"/>
-                        <circle cx="139" cy="24" r="11" fill="#86efac" stroke="#14532d" stroke-width="2.5"/>
-                        <circle cx="101" cy="23" r="5" fill="#ffffff"/>
-                        <circle cx="139" cy="23" r="5" fill="#ffffff"/>
-                        <circle cx="102" cy="23" r="2.8" fill="#14532d"/>
-                        <circle cx="138" cy="23" r="2.8" fill="#14532d"/>
-                        <ellipse cx="120" cy="43" rx="29" ry="20" fill="#86efac" stroke="#14532d" stroke-width="2.5"/>
-                        <ellipse cx="101" cy="44" rx="4.5" ry="2.5" fill="#fb7185"/>
-                        <ellipse cx="139" cy="44" rx="4.5" ry="2.5" fill="#fb7185"/>
-                        <path d="M111 45 Q120 52 129 45" fill="none" stroke="#14532d" stroke-width="2.2" stroke-linecap="round"/>
-                        <!-- Left Strawberry -->
-                        <path d="M40 34 C32 34 30 46 40 55 C50 46 48 34 40 34 Z" fill="#f43f5e" stroke="#881337" stroke-width="2"/>
-                        <path d="M33 34 L40 38 L47 34 L43 30 L37 30 Z" fill="#22c55e"/>
-                        <circle cx="38" cy="42" r="1" fill="#fef08a"/>
-                        <circle cx="43" cy="45" r="1" fill="#fef08a"/>
-                        <!-- Right Strawberry -->
-                        <path d="M200 34 C192 34 190 46 200 55 C210 46 208 34 200 34 Z" fill="#f43f5e" stroke="#881337" stroke-width="2"/>
-                        <path d="M193 34 L200 38 L207 34 L203 30 L197 30 Z" fill="#22c55e"/>
-                        <circle cx="198" cy="42" r="1" fill="#fef08a"/>
-                        <circle cx="203" cy="45" r="1" fill="#fef08a"/>
-                    </svg>`,
-                    bottomSvg: `<svg viewBox="0 0 240 40" class="w-full h-auto block">
-                        <!-- Cute Toadstool Mushroom Bottom Left -->
-                        <rect x="27" y="24" width="10" height="12" rx="3" fill="#fef3c7" stroke="#78350f" stroke-width="1.8"/>
-                        <path d="M18 25 C18 13 46 13 46 25 Z" fill="#ef4444" stroke="#7f1d1d" stroke-width="1.8"/>
-                        <circle cx="26" cy="19" r="2.2" fill="#ffffff"/>
-                        <circle cx="36" cy="18" r="2.5" fill="#ffffff"/>
-                        <!-- Daisy Flower Bottom Right -->
-                        <circle cx="208" cy="22" r="4" fill="#facc15"/>
-                        <circle cx="208" cy="15" r="3" fill="#ffffff"/>
-                        <circle cx="208" cy="29" r="3" fill="#ffffff"/>
-                        <circle cx="201" cy="22" r="3" fill="#ffffff"/>
-                        <circle cx="215" cy="22" r="3" fill="#ffffff"/>
-                    </svg>`
-                }
+            const DOTTED_THEME_STYLES = {
+                'dots-milk':   { bg: '#ffffff', dot: '#f43f5e', text: '#881337', radius: 3.4, spacing: 26 },
+                'dots-blush':  { bg: '#ffe4ec', dot: '#ffffff', text: '#881337', radius: 4.2, spacing: 26 },
+                'dots-noir':   { bg: '#111114', dot: '#facc15', text: '#fef08a', radius: 3.2, spacing: 26 },
+                'dots-matcha': { bg: '#e4f5e8', dot: '#34a853', text: '#14532d', radius: 3.2, spacing: 26 },
+                'dots-butter': { bg: '#fef3c7', dot: '#f97316', text: '#7c2d12', radius: 3.2, spacing: 26 },
+                'dots-sky':    { bg: '#e0f2fe', dot: '#3b82f6', text: '#1e3a8a', radius: 3.2, spacing: 26 }
             };
 
-            // Standalone Draggable Cartoon Character Stickers
+            const SHEET_IMAGE_FILENAME = './Gemini_Generated_Image_hb1idshb1idshb1i.jpeg';
+            const SHEET_STICKER_DEFS = [
+                { key: 'star-bear',  label: 'Bear',  row: 0, col: 0 },
+                { key: 'love-bunny', label: 'Bunny', row: 0, col: 1 },
+                { key: 'astro-cat',  label: 'Astro', row: 0, col: 2 },
+                { key: 'leaf-dino',  label: 'Dino',  row: 1, col: 0 },
+                { key: 'berry-frog', label: 'Frog',  row: 1, col: 1 },
+                { key: 'shiba-pup',  label: 'Shiba', row: 1, col: 2 },
+                { key: 'witch-boo',  label: 'Boo',   row: 2, col: 0 },
+                { key: 'cloudy',     label: 'Cloud', row: 2, col: 1 },
+                { key: 'hamster',    label: 'Hammy', row: 2, col: 2 }
+            ];
+
+            // Populated at runtime with transparent die-cut PNG cutouts from Gemini_Generated_Image_hb1idshb1idshb1i.jpeg
+            const CUTOUT_STICKER_URLS = {};
+
+            // Richly illustrated die-cut SVG fallbacks matching all 9 characters on the sheet
             const BUDDY_SVGS = {
-                bear: `<svg viewBox="0 0 64 64" class="w-full h-full">
-                    <circle cx="17" cy="18" r="9" fill="#b87a4b" stroke="#5c361a" stroke-width="2.5"/>
-                    <circle cx="17" cy="18" r="4.5" fill="#f5c6a5"/>
-                    <circle cx="47" cy="18" r="9" fill="#b87a4b" stroke="#5c361a" stroke-width="2.5"/>
-                    <circle cx="47" cy="18" r="4.5" fill="#f5c6a5"/>
-                    <circle cx="32" cy="36" r="22" fill="#c98a5b" stroke="#5c361a" stroke-width="2.5"/>
-                    <ellipse cx="32" cy="41" rx="9" ry="7" fill="#fff3e6"/>
-                    <circle cx="24" cy="33" r="2.6" fill="#3b200d"/>
-                    <circle cx="40" cy="33" r="2.6" fill="#3b200d"/>
-                    <ellipse cx="32" cy="38.5" rx="3" ry="2" fill="#3b200d"/>
-                    <path d="M28 42 Q32 45 36 42" fill="none" stroke="#3b200d" stroke-width="2" stroke-linecap="round"/>
-                    <ellipse cx="19" cy="39" rx="3.2" ry="2" fill="#ff9eb5"/>
-                    <ellipse cx="45" cy="39" rx="3.2" ry="2" fill="#ff9eb5"/>
+                'star-bear': `<svg viewBox="0 0 100 100" class="w-full h-full">
+                    <g stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+                        <circle cx="29" cy="31" r="11"/><circle cx="71" cy="31" r="11"/>
+                        <path d="M50 8 L53 16 L62 16 L55 21 L57 29 L50 24 L43 29 L45 21 L38 16 L47 16 Z"/>
+                        <ellipse cx="50" cy="54" rx="28" ry="25"/>
+                        <ellipse cx="33" cy="80" rx="10" ry="8"/><ellipse cx="67" cy="80" rx="10" ry="8"/>
+                    </g>
+                    <circle cx="29" cy="31" r="11" fill="#a66838" stroke="#4a2810" stroke-width="2.6"/>
+                    <circle cx="29" cy="31" r="5.5" fill="#f7c59f"/>
+                    <circle cx="71" cy="31" r="11" fill="#a66838" stroke="#4a2810" stroke-width="2.6"/>
+                    <circle cx="71" cy="31" r="5.5" fill="#f7c59f"/>
+                    <ellipse cx="50" cy="68" rx="22" ry="18" fill="#a66838" stroke="#4a2810" stroke-width="2.6"/>
+                    <ellipse cx="50" cy="70" rx="12" ry="10" fill="#fde6d0"/>
+                    <ellipse cx="33" cy="81" rx="9.5" ry="7.5" fill="#b87644" stroke="#4a2810" stroke-width="2.4"/>
+                    <ellipse cx="67" cy="81" rx="9.5" ry="7.5" fill="#b87644" stroke="#4a2810" stroke-width="2.4"/>
+                    <ellipse cx="50" cy="48" rx="27" ry="22" fill="#b87644" stroke="#4a2810" stroke-width="2.6"/>
+                    <ellipse cx="50" cy="53" rx="11" ry="8" fill="#fff3e6"/>
+                    <circle cx="39" cy="45" r="3" fill="#361c0a"/>
+                    <circle cx="61" cy="45" r="3" fill="#361c0a"/>
+                    <circle cx="40" cy="44" r="1" fill="#ffffff"/>
+                    <circle cx="62" cy="44" r="1" fill="#ffffff"/>
+                    <ellipse cx="50" cy="50" rx="3.4" ry="2.2" fill="#361c0a"/>
+                    <path d="M46 54 Q50 57.5 54 54" fill="none" stroke="#361c0a" stroke-width="2.2" stroke-linecap="round"/>
+                    <ellipse cx="33" cy="51" rx="4.2" ry="2.4" fill="#ff94b2"/>
+                    <ellipse cx="67" cy="51" rx="4.2" ry="2.4" fill="#ff94b2"/>
+                    <path d="M50 8 L53.2 15.5 L61.5 16 L55.2 21.2 L57.2 29 L50 24.5 L42.8 29 L44.8 21.2 L38.5 16 L46.8 15.5 Z" fill="#ffd43b" stroke="#6b3e08" stroke-width="2.2" stroke-linejoin="round"/>
                 </svg>`,
-                bunny: `<svg viewBox="0 0 64 64" class="w-full h-full">
-                    <ellipse cx="23" cy="16" rx="5.5" ry="13" transform="rotate(-8 23 16)" fill="#ffffff" stroke="#5c361a" stroke-width="2.5"/>
-                    <ellipse cx="23" cy="17" rx="2.5" ry="8" transform="rotate(-8 23 17)" fill="#ffb5c8"/>
-                    <ellipse cx="41" cy="16" rx="5.5" ry="13" transform="rotate(8 41 16)" fill="#ffffff" stroke="#5c361a" stroke-width="2.5"/>
-                    <ellipse cx="41" cy="17" rx="2.5" ry="8" transform="rotate(8 41 17)" fill="#ffb5c8"/>
-                    <ellipse cx="32" cy="39" rx="21" ry="18" fill="#ffffff" stroke="#5c361a" stroke-width="2.5"/>
-                    <circle cx="24" cy="36" r="2.5" fill="#3b200d"/>
-                    <circle cx="40" cy="36" r="2.5" fill="#3b200d"/>
-                    <path d="M29 41 L32 43.5 L35 41" fill="none" stroke="#ff7aa2" stroke-width="2" stroke-linecap="round"/>
-                    <ellipse cx="19" cy="41" rx="3.2" ry="2" fill="#ff9eb5"/>
-                    <ellipse cx="45" cy="41" rx="3.2" ry="2" fill="#ff9eb5"/>
+                'love-bunny': `<svg viewBox="0 0 100 100" class="w-full h-full">
+                    <g stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+                        <ellipse cx="38" cy="24" rx="8" ry="18" transform="rotate(-12 38 24)"/>
+                        <ellipse cx="58" cy="23" rx="8" ry="18" transform="rotate(10 58 23)"/>
+                        <ellipse cx="48" cy="56" rx="25" ry="26"/>
+                        <path d="M68 54 C68 47 58 47 58 54 C58 61 68 68 68 68 C68 68 78 61 78 54 C78 47 68 47 68 54 Z"/>
+                    </g>
+                    <ellipse cx="38" cy="24" rx="7.5" ry="17" transform="rotate(-12 38 24)" fill="#ffffff" stroke="#592c3c" stroke-width="2.5"/>
+                    <ellipse cx="38" cy="25" rx="3.5" ry="11" transform="rotate(-12 38 25)" fill="#ffb3c6"/>
+                    <ellipse cx="58" cy="23" rx="7.5" ry="17" transform="rotate(10 58 23)" fill="#ffffff" stroke="#592c3c" stroke-width="2.5"/>
+                    <ellipse cx="58" cy="24" rx="3.5" ry="11" transform="rotate(10 58 24)" fill="#ffb3c6"/>
+                    <circle cx="24" cy="73" r="6.5" fill="#ffffff" stroke="#592c3c" stroke-width="2.4"/>
+                    <ellipse cx="47" cy="69" rx="19" ry="17" fill="#ffffff" stroke="#592c3c" stroke-width="2.5"/>
+                    <ellipse cx="48" cy="47" rx="23" ry="19" fill="#ffffff" stroke="#592c3c" stroke-width="2.5"/>
+                    <path d="M35 45 Q39 41 43 45" fill="none" stroke="#592c3c" stroke-width="2.4" stroke-linecap="round"/>
+                    <path d="M54 45 Q58 41 62 45" fill="none" stroke="#592c3c" stroke-width="2.4" stroke-linecap="round"/>
+                    <path d="M45 49 L48.5 51.5 L52 49" fill="none" stroke="#ff6b95" stroke-width="2.2" stroke-linecap="round"/>
+                    <ellipse cx="33" cy="50" rx="4" ry="2.2" fill="#ff9ebb"/>
+                    <ellipse cx="63" cy="50" rx="4" ry="2.2" fill="#ff9ebb"/>
+                    <path d="M68 54 C68 47 57 47 57 54 C57 62 68 69 68 69 C68 69 79 62 79 54 C79 47 68 47 68 54 Z" fill="#ff5c8a" stroke="#592c3c" stroke-width="2.4" stroke-linejoin="round"/>
+                    <ellipse cx="63" cy="52" rx="2.2" ry="1.2" transform="rotate(-25 63 52)" fill="#ffc2d4"/>
                 </svg>`,
-                astrocat: `<svg viewBox="0 0 64 64" class="w-full h-full">
-                    <circle cx="32" cy="34" r="25" fill="#93c5fd" fill-opacity="0.35" stroke="#e0f2fe" stroke-width="2.5"/>
-                    <polygon points="16,23 19,11 28,20" fill="#fbbf24" stroke="#78350f" stroke-width="2"/>
-                    <polygon points="48,23 45,11 36,20" fill="#fbbf24" stroke="#78350f" stroke-width="2"/>
-                    <ellipse cx="32" cy="35" rx="17" ry="14" fill="#fef3c7" stroke="#78350f" stroke-width="2"/>
-                    <circle cx="25" cy="33" r="2.3" fill="#1e1b4b"/>
-                    <circle cx="39" cy="33" r="2.3" fill="#1e1b4b"/>
-                    <polygon points="30,37 34,37 32,39.5" fill="#fb7185"/>
-                    <path d="M28 41 Q32 44 36 41" fill="none" stroke="#78350f" stroke-width="1.8" stroke-linecap="round"/>
-                    <rect x="17" y="51" width="30" height="6" rx="3" fill="#f8fafc" stroke="#64748b" stroke-width="1.8"/>
+                'astro-cat': `<svg viewBox="0 0 100 100" class="w-full h-full">
+                    <g stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+                        <circle cx="50" cy="43" r="28"/>
+                        <ellipse cx="52" cy="73" rx="20" ry="15"/>
+                        <path d="M70 72 Q86 64 82 52"/>
+                    </g>
+                    <path d="M68 72 Q85 64 81 52" fill="none" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+                    <path d="M68 72 Q85 64 81 52" fill="none" stroke="#475569" stroke-width="2.4" stroke-linecap="round"/>
+                    <ellipse cx="52" cy="73" rx="19" ry="14" fill="#f1f5f9" stroke="#475569" stroke-width="2.5"/>
+                    <rect x="44" y="67" width="16" height="9" rx="3" fill="#94a3b8" stroke="#475569" stroke-width="1.8"/>
+                    <circle cx="50" cy="43" r="27" fill="#bae6fd" fill-opacity="0.45" stroke="#475569" stroke-width="2.6"/>
+                    <polygon points="32,33 35,19 45,28" fill="#e2e8f0" stroke="#475569" stroke-width="2.2" stroke-linejoin="round"/>
+                    <polygon points="68,33 65,19 55,28" fill="#e2e8f0" stroke="#475569" stroke-width="2.2" stroke-linejoin="round"/>
+                    <ellipse cx="50" cy="44" rx="20" ry="16" fill="#f8fafc" stroke="#475569" stroke-width="2.2"/>
+                    <circle cx="42" cy="42" r="3.4" fill="#1e1b4b"/>
+                    <circle cx="58" cy="42" r="3.4" fill="#1e1b4b"/>
+                    <circle cx="43" cy="41" r="1.2" fill="#ffffff"/>
+                    <circle cx="59" cy="41" r="1.2" fill="#ffffff"/>
+                    <polygon points="48,46 52,46 50,48.5" fill="#fb7185"/>
+                    <path d="M46 50 Q50 53 54 50" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+                    <rect x="33" y="60" width="34" height="6" rx="3" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+                    <path d="M18 24 L20 19 L22 24 L27 26 L22 28 L20 33 L18 28 L13 26 Z" fill="#fde047" stroke="#854d0e" stroke-width="1.2"/>
+                    <circle cx="84" cy="28" r="2.8" fill="#fde047"/>
                 </svg>`,
-                dino: `<svg viewBox="0 0 64 64" class="w-full h-full">
-                    <path d="M21 15 L26 8 L32 14 L38 8 L43 15" fill="#fbbf24" stroke="#14532d" stroke-width="2" stroke-linejoin="round"/>
-                    <ellipse cx="32" cy="36" rx="22" ry="19" fill="#4ade80" stroke="#14532d" stroke-width="2.5"/>
-                    <circle cx="24" cy="33" r="2.6" fill="#14532d"/>
-                    <circle cx="40" cy="33" r="2.6" fill="#14532d"/>
-                    <ellipse cx="19" cy="39" rx="3.2" ry="2" fill="#fda4af"/>
-                    <ellipse cx="45" cy="39" rx="3.2" ry="2" fill="#fda4af"/>
-                    <path d="M26 41 Q32 46 38 41" fill="none" stroke="#14532d" stroke-width="2.2" stroke-linecap="round"/>
+                'leaf-dino': `<svg viewBox="0 0 100 100" class="w-full h-full">
+                    <g stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+                        <path d="M22 68 Q14 66 16 58 L28 60 Z"/>
+                        <ellipse cx="52" cy="54" rx="24" ry="28"/>
+                        <path d="M48 24 Q60 12 68 22 Q58 30 48 24 Z"/>
+                    </g>
+                    <polygon points="30,36 23,39 29,44" fill="#fbbf24" stroke="#14532d" stroke-width="2"/>
+                    <polygon points="27,48 20,52 27,56" fill="#fbbf24" stroke="#14532d" stroke-width="2"/>
+                    <polygon points="28,60 21,64 28,68" fill="#fbbf24" stroke="#14532d" stroke-width="2"/>
+                    <path d="M32 68 Q15 69 15 59 Q23 58 32 61 Z" fill="#4ade80" stroke="#14532d" stroke-width="2.5" stroke-linejoin="round"/>
+                    <ellipse cx="51" cy="64" rx="21" ry="20" fill="#4ade80" stroke="#14532d" stroke-width="2.5"/>
+                    <ellipse cx="57" cy="66" rx="12" ry="14" fill="#fef08a"/>
+                    <ellipse cx="42" cy="83" rx="7" ry="5" fill="#4ade80" stroke="#14532d" stroke-width="2.2"/>
+                    <ellipse cx="60" cy="83" rx="7" ry="5" fill="#4ade80" stroke="#14532d" stroke-width="2.2"/>
+                    <ellipse cx="53" cy="40" rx="22" ry="17" fill="#4ade80" stroke="#14532d" stroke-width="2.5"/>
+                    <circle cx="62" cy="37" r="3" fill="#14532d"/>
+                    <circle cx="63" cy="36" r="1" fill="#ffffff"/>
+                    <ellipse cx="53" cy="43" rx="3.8" ry="2.2" fill="#ff8fab"/>
+                    <path d="M56 46 Q63 50 70 45" fill="none" stroke="#14532d" stroke-width="2.2" stroke-linecap="round"/>
+                    <path d="M49 23 Q60 11 69 21 Q58 29 49 23 Z" fill="#22c55e" stroke="#14532d" stroke-width="2.2" stroke-linejoin="round"/>
                 </svg>`,
-                frog: `<svg viewBox="0 0 64 64" class="w-full h-full">
-                    <circle cx="20" cy="20" r="9" fill="#86efac" stroke="#14532d" stroke-width="2.5"/>
-                    <circle cx="44" cy="20" r="9" fill="#86efac" stroke="#14532d" stroke-width="2.5"/>
-                    <circle cx="20" cy="19" r="4" fill="#ffffff"/>
-                    <circle cx="44" cy="19" r="4" fill="#ffffff"/>
-                    <circle cx="20" cy="19" r="2.2" fill="#14532d"/>
-                    <circle cx="44" cy="19" r="2.2" fill="#14532d"/>
-                    <ellipse cx="32" cy="38" rx="23" ry="17" fill="#86efac" stroke="#14532d" stroke-width="2.5"/>
-                    <ellipse cx="19" cy="39" rx="3.5" ry="2" fill="#fb7185"/>
-                    <ellipse cx="45" cy="39" rx="3.5" ry="2" fill="#fb7185"/>
-                    <path d="M25 41 Q32 47 39 41" fill="none" stroke="#14532d" stroke-width="2.2" stroke-linecap="round"/>
+                'berry-frog': `<svg viewBox="0 0 100 100" class="w-full h-full">
+                    <g stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+                        <circle cx="34" cy="27" r="11"/><circle cx="66" cy="27" r="11"/>
+                        <ellipse cx="50" cy="54" rx="28" ry="28"/>
+                    </g>
+                    <circle cx="34" cy="27" r="11" fill="#86efac" stroke="#14532d" stroke-width="2.5"/>
+                    <circle cx="66" cy="27" r="11" fill="#86efac" stroke="#14532d" stroke-width="2.5"/>
+                    <circle cx="34" cy="27" r="5" fill="#14532d"/>
+                    <circle cx="66" cy="27" r="5" fill="#14532d"/>
+                    <circle cx="35.5" cy="25.5" r="1.6" fill="#ffffff"/>
+                    <circle cx="67.5" cy="25.5" r="1.6" fill="#ffffff"/>
+                    <ellipse cx="50" cy="56" rx="27" ry="25" fill="#86efac" stroke="#14532d" stroke-width="2.5"/>
+                    <ellipse cx="32" cy="45" rx="4.5" ry="2.5" fill="#ff8fab"/>
+                    <ellipse cx="68" cy="45" rx="4.5" ry="2.5" fill="#ff8fab"/>
+                    <path d="M43 44 Q50 50 57 44" fill="none" stroke="#14532d" stroke-width="2.2" stroke-linecap="round"/>
+                    <path d="M50 54 C36 54 33 72 50 84 C67 72 64 54 50 54 Z" fill="#f43f5e" stroke="#881337" stroke-width="2.4" stroke-linejoin="round"/>
+                    <path d="M40 54 L50 60 L60 54 L55 49 L45 49 Z" fill="#22c55e" stroke="#14532d" stroke-width="1.8" stroke-linejoin="round"/>
+                    <circle cx="45" cy="66" r="1.3" fill="#fef08a"/>
+                    <circle cx="55" cy="66" r="1.3" fill="#fef08a"/>
+                    <circle cx="50" cy="73" r="1.3" fill="#fef08a"/>
+                    <ellipse cx="37" cy="65" rx="5.5" ry="4" fill="#86efac" stroke="#14532d" stroke-width="2"/>
+                    <ellipse cx="63" cy="65" rx="5.5" ry="4" fill="#86efac" stroke="#14532d" stroke-width="2"/>
                 </svg>`,
-                shiba: `<svg viewBox="0 0 64 64" class="w-full h-full">
-                    <polygon points="12,26 16,8 28,20" fill="#f59e0b" stroke="#78350f" stroke-width="2.5" stroke-linejoin="round"/>
-                    <polygon points="52,26 48,8 36,20" fill="#f59e0b" stroke="#78350f" stroke-width="2.5" stroke-linejoin="round"/>
-                    <circle cx="32" cy="36" r="22" fill="#fbbf24" stroke="#78350f" stroke-width="2.5"/>
-                    <path d="M14 38 Q32 30 50 38 Q48 56 32 56 Q16 56 14 38 Z" fill="#fffbeb"/>
-                    <circle cx="24" cy="33" r="2.5" fill="#451a03"/>
-                    <circle cx="40" cy="33" r="2.5" fill="#451a03"/>
-                    <ellipse cx="32" cy="39" rx="3.5" ry="2.5" fill="#451a03"/>
-                    <path d="M28 43 Q32 47 36 43" fill="none" stroke="#451a03" stroke-width="2" stroke-linecap="round"/>
-                    <circle cx="19" cy="40" r="3" fill="#fda4af"/>
-                    <circle cx="45" cy="40" r="3" fill="#fda4af"/>
+                'shiba-pup': `<svg viewBox="0 0 100 100" class="w-full h-full">
+                    <g stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+                        <polygon points="27,36 31,16 44,28"/><polygon points="73,36 69,16 56,28"/>
+                        <ellipse cx="50" cy="54" rx="26" ry="28"/>
+                    </g>
+                    <polygon points="27,36 31,16 44,28" fill="#f59e0b" stroke="#6b340a" stroke-width="2.5" stroke-linejoin="round"/>
+                    <polygon points="73,36 69,16 56,28" fill="#f59e0b" stroke="#6b340a" stroke-width="2.5" stroke-linejoin="round"/>
+                    <ellipse cx="50" cy="68" rx="20" ry="17" fill="#f59e0b" stroke="#6b340a" stroke-width="2.5"/>
+                    <ellipse cx="50" cy="70" rx="12" ry="11" fill="#fffbeb"/>
+                    <path d="M33 58 Q50 66 67 58 L50 72 Z" fill="#22c55e" stroke="#14532d" stroke-width="2.2" stroke-linejoin="round"/>
+                    <ellipse cx="50" cy="43" rx="24" ry="19" fill="#f59e0b" stroke="#6b340a" stroke-width="2.5"/>
+                    <path d="M29 45 Q50 38 71 45 Q68 60 50 60 Q32 60 29 45 Z" fill="#fffbeb"/>
+                    <circle cx="40" cy="40" r="3.2" fill="#3b1c06"/>
+                    <circle cx="60" cy="40" r="3.2" fill="#3b1c06"/>
+                    <circle cx="41" cy="39" r="1.2" fill="#ffffff"/>
+                    <circle cx="61" cy="39" r="1.2" fill="#ffffff"/>
+                    <ellipse cx="50" cy="46" rx="3.4" ry="2.2" fill="#3b1c06"/>
+                    <path d="M46 50 Q50 53.5 54 50" fill="none" stroke="#3b1c06" stroke-width="2.2" stroke-linecap="round"/>
+                    <ellipse cx="34" cy="46" rx="3.8" ry="2.2" fill="#ff9ebb"/>
+                    <ellipse cx="66" cy="46" rx="3.8" ry="2.2" fill="#ff9ebb"/>
                 </svg>`,
-                cloud: `<svg viewBox="0 0 64 64" class="w-full h-full">
-                    <path d="M18 46 H48 A11 11 0 0 0 47 24 A15 15 0 0 0 19 21 A12 12 0 0 0 18 46 Z" fill="#ffffff" stroke="#64748b" stroke-width="2.5" stroke-linejoin="round"/>
-                    <circle cx="26" cy="33" r="2.3" fill="#334155"/>
-                    <circle cx="39" cy="33" r="2.3" fill="#334155"/>
-                    <path d="M30 37 Q32.5 40 35 37" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
-                    <ellipse cx="21" cy="37" rx="3" ry="1.8" fill="#fda4af"/>
-                    <ellipse cx="44" cy="37" rx="3" ry="1.8" fill="#fda4af"/>
+                'witch-boo': `<svg viewBox="0 0 100 100" class="w-full h-full">
+                    <g stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+                        <path d="M22 36 Q50 42 78 36 L60 28 L52 10 L40 28 Z"/>
+                        <path d="M28 82 L28 48 A22 22 0 0 1 72 48 L72 82 L61 74 L50 82 L39 74 Z"/>
+                    </g>
+                    <path d="M28 82 L28 48 A22 22 0 0 1 72 48 L72 82 L61 74 L50 82 L39 74 Z" fill="#f8fafc" stroke="#334155" stroke-width="2.5" stroke-linejoin="round"/>
+                    <ellipse cx="50" cy="36" rx="28" ry="6.5" fill="#581c87" stroke="#2e1065" stroke-width="2.4"/>
+                    <path d="M34 35 L48 11 L65 35 Z" fill="#6b21a8" stroke="#2e1065" stroke-width="2.4" stroke-linejoin="round"/>
+                    <path d="M36 31 Q50 34 63 31" fill="none" stroke="#f59e0b" stroke-width="3.5"/>
+                    <circle cx="42" cy="51" r="3" fill="#1e293b"/>
+                    <circle cx="58" cy="51" r="3" fill="#1e293b"/>
+                    <path d="M47 56 Q50 59.5 53 56" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+                    <ellipse cx="35" cy="55" rx="3.8" ry="2" fill="#ff9ebb"/>
+                    <ellipse cx="65" cy="55" rx="3.8" ry="2" fill="#ff9ebb"/>
+                    <path d="M18 52 L20 48 L22 52 L26 54 L22 56 L20 60 L18 56 L14 54 Z" fill="#fbbf24"/>
                 </svg>`,
-                kitty: `<svg viewBox="0 0 64 64" class="w-full h-full">
-                    <polygon points="14,26 16,10 28,20" fill="#ffffff" stroke="#334155" stroke-width="2.5" stroke-linejoin="round"/>
-                    <polygon points="50,26 48,10 36,20" fill="#ffffff" stroke="#334155" stroke-width="2.5" stroke-linejoin="round"/>
-                    <ellipse cx="32" cy="37" rx="23" ry="18" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
-                    <circle cx="22" cy="36" r="2.5" fill="#1e293b"/>
-                    <circle cx="42" cy="36" r="2.5" fill="#1e293b"/>
-                    <ellipse cx="32" cy="40" rx="3" ry="2" fill="#facc15" stroke="#854d0e" stroke-width="1.2"/>
-                    <circle cx="45" cy="18" r="5" fill="#f43f5e" stroke="#881337" stroke-width="1.8"/>
-                    <circle cx="52" cy="22" r="4.5" fill="#f43f5e" stroke="#881337" stroke-width="1.8"/>
-                    <circle cx="48" cy="20" r="2.5" fill="#fda4af"/>
+                'cloudy': `<svg viewBox="0 0 100 100" class="w-full h-full">
+                    <g stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+                        <path d="M46 60 Q52 76 64 84 L78 76 Q66 68 62 56 Z"/>
+                        <path d="M24 62 H74 A15 15 0 0 0 72 32 A20 20 0 0 0 34 28 A16 16 0 0 0 24 62 Z"/>
+                    </g>
+                    <path d="M45 58 Q51 75 62 84 L77 75 Q66 67 62 55 Z" fill="#f43f5e" stroke="#475569" stroke-width="2"/>
+                    <path d="M49 58 Q54 73 65 82 L74 76 Q64 68 60 56 Z" fill="#facc15"/>
+                    <path d="M53 58 Q58 71 68 80 L74 76 Q65 68 61 56 Z" fill="#38bdf8"/>
+                    <path d="M24 62 H74 A15 15 0 0 0 72 32 A20 20 0 0 0 34 28 A16 16 0 0 0 24 62 Z" fill="#f0f9ff" stroke="#475569" stroke-width="2.5" stroke-linejoin="round"/>
+                    <path d="M36 44 Q40 48 44 44" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+                    <path d="M55 44 Q59 48 63 44" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+                    <path d="M47 49 Q50 52 53 49" fill="none" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+                    <ellipse cx="32" cy="49" rx="4" ry="2.2" fill="#ff9ebb"/>
+                    <ellipse cx="67" cy="49" rx="4" ry="2.2" fill="#ff9ebb"/>
                 </svg>`,
-                ghost: `<svg viewBox="0 0 64 64" class="w-full h-full">
-                    <path d="M16 52 L16 28 A16 16 0 0 1 48 28 L48 52 L41 46 L35 52 L29 46 L23 52 Z" fill="#f8fafc" stroke="#475569" stroke-width="2.5" stroke-linejoin="round"/>
-                    <circle cx="26" cy="28" r="2.6" fill="#1e293b"/>
-                    <circle cx="38" cy="28" r="2.6" fill="#1e293b"/>
-                    <ellipse cx="32" cy="34" rx="3" ry="3.8" fill="#fb7185"/>
-                    <ellipse cx="21" cy="33" rx="2.8" ry="1.8" fill="#fda4af"/>
-                    <ellipse cx="43" cy="33" rx="2.8" ry="1.8" fill="#fda4af"/>
+                'hamster': `<svg viewBox="0 0 100 100" class="w-full h-full">
+                    <g stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+                        <circle cx="31" cy="28" r="9"/><circle cx="69" cy="28" r="9"/>
+                        <ellipse cx="50" cy="56" rx="26" ry="27"/>
+                    </g>
+                    <circle cx="31" cy="28" r="9" fill="#fbcfe8" stroke="#6b2146" stroke-width="2.4"/>
+                    <circle cx="69" cy="28" r="9" fill="#fbcfe8" stroke="#6b2146" stroke-width="2.4"/>
+                    <ellipse cx="50" cy="57" rx="25" ry="26" fill="#fbcfe8" stroke="#6b2146" stroke-width="2.5"/>
+                    <circle cx="40" cy="46" r="3" fill="#4a1530"/>
+                    <circle cx="60" cy="46" r="3" fill="#4a1530"/>
+                    <circle cx="41" cy="45" r="1" fill="#ffffff"/>
+                    <circle cx="61" cy="45" r="1" fill="#ffffff"/>
+                    <ellipse cx="50" cy="51" rx="2.8" ry="2" fill="#f43f5e"/>
+                    <ellipse cx="33" cy="52" rx="4.5" ry="2.6" fill="#ff85b3"/>
+                    <ellipse cx="67" cy="52" rx="4.5" ry="2.6" fill="#ff85b3"/>
+                    <ellipse cx="50" cy="64" rx="5.5" ry="8" fill="#475569" stroke="#1e293b" stroke-width="1.8"/>
+                    <line x1="50" y1="57" x2="50" y2="71" stroke="#f8fafc" stroke-width="1.6"/>
+                    <ellipse cx="42" cy="64" rx="4.5" ry="3.5" fill="#fbcfe8" stroke="#6b2146" stroke-width="1.8"/>
+                    <ellipse cx="58" cy="64" rx="4.5" ry="3.5" fill="#fbcfe8" stroke="#6b2146" stroke-width="1.8"/>
                 </svg>`
             };
 
             function svgToDataUri(svgStr) {
-                return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgStr.trim());
+                let normalized = svgStr.trim();
+                if (!normalized.includes('xmlns=')) {
+                    normalized = normalized.replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg"');
+                }
+                return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(normalized);
             }
 
             // ==========================================
@@ -882,7 +830,6 @@
             const shotCounterBadge = document.getElementById('shot-counter-badge');
             const slotHelperText = document.getElementById('slot-helper-text');
             const stripPreviewEl = document.getElementById('strip-preview');
-            const stripCartoonArtEl = document.getElementById('strip-cartoon-art');
             const stripPhotosGridEl = document.getElementById('strip-photos-grid');
             const previewCaptionEl = document.getElementById('preview-caption');
             const previewDateEl = document.getElementById('preview-date');
@@ -902,6 +849,140 @@
             const btnMobileNextStudio = document.getElementById('btn-mobile-next-studio');
 
             inputDateEl.value = state.dateText;
+
+            async function initSheetStickers() {
+                const paletteEl = document.getElementById('buddy-palette');
+                if (paletteEl) {
+                    paletteEl.innerHTML = '';
+                    SHEET_STICKER_DEFS.forEach(def => {
+                        const btn = document.createElement('button');
+                        btn.type = 'button';
+                        btn.dataset.buddy = def.key;
+                        btn.className = 'buddy-add-btn py-1.5 px-1 rounded-xl bg-zinc-950 hover:bg-zinc-800 active:scale-90 border border-zinc-800 flex flex-col items-center gap-0.5 transition';
+                        const fallbackSrc = svgToDataUri(BUDDY_SVGS[def.key]);
+                        btn.innerHTML = `
+                            <img src="${fallbackSrc}" alt="${def.label}" class="w-8 h-8 object-contain pointer-events-none">
+                            <span class="text-[9px] text-zinc-400 font-medium">${def.label}</span>
+                        `;
+                        const imgEl = btn.querySelector('img');
+                        imgEl.onerror = () => { imgEl.src = fallbackSrc; };
+                        paletteEl.appendChild(btn);
+                    });
+                }
+
+                // Resolve relative to index.html on HTTP(S) hosts, safely falling back in blob: preview sandboxes
+                let resolvedSheetUrl = SHEET_IMAGE_FILENAME;
+                if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+                    try {
+                        resolvedSheetUrl = new URL(SHEET_IMAGE_FILENAME, window.location.href).href;
+                    } catch (_) {
+                        resolvedSheetUrl = SHEET_IMAGE_FILENAME;
+                    }
+                }
+                const sheetImg = await loadImageAsync(resolvedSheetUrl);
+                if (!sheetImg || !sheetImg.width || !sheetImg.height) return;
+
+                const cellW = Math.floor(sheetImg.width / 3);
+                const cellH = Math.floor(sheetImg.height / 3);
+
+                SHEET_STICKER_DEFS.forEach(def => {
+                    const sx = def.col * cellW;
+                    const sy = def.row * cellH;
+                    const c = document.createElement('canvas');
+                    c.width = cellW;
+                    c.height = cellH;
+                    const ctx = c.getContext('2d');
+                    ctx.drawImage(sheetImg, sx, sy, cellW, cellH, 0, 0, cellW, cellH);
+
+                    let imgData;
+                    try {
+                        imgData = ctx.getImageData(0, 0, cellW, cellH);
+                    } catch (err) {
+                        return;
+                    }
+                    const data = imgData.data;
+                    const visited = new Uint8Array(cellW * cellH);
+                    const queue = new Int32Array(cellW * cellH);
+                    let head = 0, tail = 0;
+
+                    // Detect checkered gray/charcoal background pixels outside the white die-cut border
+                    const isBgPixel = (idx) => {
+                        const p = idx * 4;
+                        const r = data[p], g = data[p + 1], b = data[p + 2];
+                        const maxC = Math.max(r, g, b);
+                        const minC = Math.min(r, g, b);
+                        return (maxC - minC) < 26 && maxC < 175;
+                    };
+
+                    const enqueueIfBg = (x, y) => {
+                        if (x < 0 || x >= cellW || y < 0 || y >= cellH) return;
+                        const idx = y * cellW + x;
+                        if (visited[idx]) return;
+                        visited[idx] = 1;
+                        if (isBgPixel(idx)) {
+                            queue[tail++] = idx;
+                        }
+                    };
+
+                    for (let x = 0; x < cellW; x++) {
+                        enqueueIfBg(x, 0);
+                        enqueueIfBg(x, cellH - 1);
+                    }
+                    for (let y = 0; y < cellH; y++) {
+                        enqueueIfBg(0, y);
+                        enqueueIfBg(cellW - 1, y);
+                    }
+
+                    while (head < tail) {
+                        const idx = queue[head++];
+                        data[idx * 4 + 3] = 0;
+                        const x = idx % cellW;
+                        const y = (idx - x) / cellW;
+                        enqueueIfBg(x - 1, y);
+                        enqueueIfBg(x + 1, y);
+                        enqueueIfBg(x, y - 1);
+                        enqueueIfBg(x, y + 1);
+                    }
+
+                    ctx.putImageData(imgData, 0, 0);
+
+                    let minX = cellW, minY = cellH, maxX = 0, maxY = 0;
+                    for (let y = 0; y < cellH; y++) {
+                        for (let x = 0; x < cellW; x++) {
+                            if (data[(y * cellW + x) * 4 + 3] > 20) {
+                                if (x < minX) minX = x;
+                                if (x > maxX) maxX = x;
+                                if (y < minY) minY = y;
+                                if (y > maxY) maxY = y;
+                            }
+                        }
+                    }
+
+                    if (maxX > minX && maxY > minY) {
+                        const pad = 4;
+                        minX = Math.max(0, minX - pad);
+                        minY = Math.max(0, minY - pad);
+                        maxX = Math.min(cellW - 1, maxX + pad);
+                        maxY = Math.min(cellH - 1, maxY + pad);
+                        const cropW = maxX - minX + 1;
+                        const cropH = maxY - minY + 1;
+                        const cropCanvas = document.createElement('canvas');
+                        cropCanvas.width = cropW;
+                        cropCanvas.height = cropH;
+                        cropCanvas.getContext('2d').drawImage(c, minX, minY, cropW, cropH, 0, 0, cropW, cropH);
+                        CUTOUT_STICKER_URLS[def.key] = cropCanvas.toDataURL('image/png');
+                    } else {
+                        CUTOUT_STICKER_URLS[def.key] = c.toDataURL('image/png');
+                    }
+
+                    const btnImg = paletteEl?.querySelector(`[data-buddy="${def.key}"] img`);
+                    if (btnImg) {
+                        btnImg.src = CUTOUT_STICKER_URLS[def.key];
+                    }
+                });
+
+                renderStickers();
+            }
 
             // ==========================================
             // 3. MOBILE TAB NAVIGATION
@@ -1042,7 +1123,6 @@
                     statusText.textContent = 'Camera Ready';
                     liveDot.className = 'w-2 h-2 rounded-full bg-emerald-400 animate-pulse';
 
-                    // Enumerate cameras for switching
                     const devices = await navigator.mediaDevices.enumerateDevices();
                     state.videoDevices = devices.filter(d => d.kind === 'videoinput');
                 } catch (err) {
@@ -1055,14 +1135,12 @@
                 }
             }
 
-            // Mirror toggle
             document.getElementById('btn-mirror').addEventListener('click', () => {
                 state.isMirrored = !state.isMirrored;
                 videoEl.classList.toggle('-scale-x-100', state.isMirrored);
                 showToast(state.isMirrored ? 'Mirror enabled' : 'Mirror disabled');
             });
 
-            // Mobile Viewfinder Aspect Ratio Toggle (4:3 vs 3:4)
             document.getElementById('btn-aspect').addEventListener('click', () => {
                 state.isPortraitAspect = !state.isPortraitAspect;
                 const label = document.getElementById('label-aspect');
@@ -1077,7 +1155,6 @@
                 }
             });
 
-            // Switch camera (front/back on mobile)
             document.getElementById('btn-switch-cam').addEventListener('click', async () => {
                 if (state.videoDevices.length < 2) {
                     showToast('Only one camera detected on this device', 'amber');
@@ -1098,7 +1175,6 @@
 
             document.getElementById('btn-retry-camera').addEventListener('click', () => initCamera());
 
-            // Live Filter Pills
             document.querySelectorAll('.filter-btn').forEach(btn => {
                 btn.addEventListener('click', () => {
                     state.activeFilter = btn.dataset.filter;
@@ -1110,7 +1186,6 @@
                 });
             });
 
-            // Countdown Timer Pills
             document.querySelectorAll('.timer-btn').forEach(btn => {
                 btn.addEventListener('click', () => {
                     state.timerSeconds = parseInt(btn.dataset.timer, 10);
@@ -1126,7 +1201,7 @@
             // ==========================================
             function triggerFlashEffect() {
                 shutterFlash.classList.remove('hidden', 'animate-flash');
-                void shutterFlash.offsetWidth; // Force reflow
+                void shutterFlash.offsetWidth;
                 shutterFlash.classList.add('animate-flash');
                 playShutterSound();
             }
@@ -1140,7 +1215,6 @@
                 const vw = videoEl.videoWidth || 1280;
                 const vh = videoEl.videoHeight || 960;
 
-                // Target 4:3 crop centered on video feed
                 const targetAspect = 4 / 3;
                 let sx = 0, sy = 0, sw = vw, sh = vh;
                 const currentAspect = vw / vh;
@@ -1203,7 +1277,6 @@
                 });
             }
 
-            // Start 4-Shot Automated Booth Sequence
             document.getElementById('btn-start-booth').addEventListener('click', async () => {
                 if (state.isCapturingSequence) return;
                 if (!state.stream) {
@@ -1218,7 +1291,6 @@
                 startBtn.classList.add('opacity-80', 'cursor-wait');
                 statusText.textContent = 'Booth Running...';
 
-                // Clear existing photos if all 4 are already full
                 if (state.photos.every(p => p !== null)) {
                     state.photos = [null, null, null, null];
                     updateUI();
@@ -1240,13 +1312,11 @@
                 statusText.textContent = '4 Shots Complete!';
                 showToast('Awesome! Your 4-shot strip is ready!', 'emerald');
 
-                // Auto-advance to Frame & Save tab on phones once 4 photos are captured
                 if (window.innerWidth < 768 && state.photos.every(p => p !== null)) {
                     setTimeout(() => switchMobileTab('studio'), 650);
                 }
             });
 
-            // Single Snap (fills selected slot or next empty slot)
             document.getElementById('btn-snap-single').addEventListener('click', () => {
                 if (state.isCapturingSequence) return;
                 let targetIdx = state.selectedSlotIndex !== null
@@ -1261,7 +1331,6 @@
                 }
             });
 
-            // File Upload Handler (Supports uploading 1 to 4 photos at once)
             document.getElementById('file-upload-input').addEventListener('change', (e) => {
                 const files = Array.from(e.target.files || []).slice(0, 4);
                 if (!files.length) return;
@@ -1320,7 +1389,6 @@
                                 : 'border-dashed border-zinc-800 bg-zinc-950/70 hover:border-zinc-700'
                     }`;
 
-                    // Tap to select, or tap a second slot to swap photos (mobile-friendly!)
                     slotDiv.addEventListener('click', () => {
                         if (state.selectedSlotIndex === null) {
                             state.selectedSlotIndex = idx;
@@ -1364,7 +1432,6 @@
                     reelSlotsEl.appendChild(slotDiv);
                 });
 
-                // Attach retake button listeners
                 reelSlotsEl.querySelectorAll('[data-retake]').forEach(btn => {
                     btn.addEventListener('click', (e) => {
                         e.stopPropagation();
@@ -1385,20 +1452,25 @@
                 sprocketLeft.classList.add('hidden');
                 sprocketRight.classList.add('hidden');
                 stripPreviewEl.classList.remove('px-6', 'p-3.5', 'pt-1', 'pb-5', 'pb-2');
-                stripCartoonArtEl.innerHTML = '';
 
                 switch (state.theme) {
-                    case 'kawaii-bear':
-                        stripPreviewEl.classList.add('theme-kawaii-bear', 'text-[#5c361a]', 'p-3.5', 'pt-1', 'pb-1');
+                    case 'dots-milk':
+                        stripPreviewEl.classList.add('theme-dots-milk', 'text-[#881337]', 'p-3.5', 'pb-5');
                         break;
-                    case 'space-cat':
-                        stripPreviewEl.classList.add('theme-space-cat', 'text-amber-200', 'p-3.5', 'pt-1', 'pb-1');
+                    case 'dots-blush':
+                        stripPreviewEl.classList.add('theme-dots-blush', 'text-[#881337]', 'p-3.5', 'pb-5');
                         break;
-                    case 'dino-pals':
-                        stripPreviewEl.classList.add('theme-dino-pals', 'text-[#14532d]', 'p-3.5', 'pt-1', 'pb-1');
+                    case 'dots-noir':
+                        stripPreviewEl.classList.add('theme-dots-noir', 'text-amber-200', 'border', 'border-zinc-800', 'p-3.5', 'pb-5');
                         break;
-                    case 'frog-berry':
-                        stripPreviewEl.classList.add('theme-frog-berry', 'text-[#881337]', 'p-3.5', 'pt-1', 'pb-1');
+                    case 'dots-matcha':
+                        stripPreviewEl.classList.add('theme-dots-matcha', 'text-[#14532d]', 'p-3.5', 'pb-5');
+                        break;
+                    case 'dots-butter':
+                        stripPreviewEl.classList.add('theme-dots-butter', 'text-[#7c2d12]', 'p-3.5', 'pb-5');
+                        break;
+                    case 'dots-sky':
+                        stripPreviewEl.classList.add('theme-dots-sky', 'text-[#1e3a8a]', 'p-3.5', 'pb-5');
                         break;
                     case 'matte-black':
                         stripPreviewEl.classList.add('bg-zinc-950', 'text-zinc-100', 'border', 'border-zinc-800', 'p-3.5', 'pb-5');
@@ -1417,7 +1489,7 @@
                         sprocketLeft.classList.remove('hidden');
                         sprocketRight.classList.remove('hidden');
                         break;
-                    default: // classic-white
+                    default:
                         stripPreviewEl.classList.add('bg-white', 'text-zinc-900', 'p-3.5', 'pb-5');
                         break;
                 }
@@ -1432,18 +1504,8 @@
 
                 stripPhotosGridEl.innerHTML = '';
 
-                const isCartoonTheme = Boolean(CARTOON_THEME_ART[state.theme]);
-                const cartoonArt = CARTOON_THEME_ART[state.theme];
-
-                // Inject Top Cartoon Character Artwork above photos
-                if (cartoonArt) {
-                    const topArtWrap = document.createElement('div');
-                    topArtWrap.className = '-mx-1 -mt-0.5 mb-1 pointer-events-none select-none';
-                    topArtWrap.innerHTML = cartoonArt.topSvg;
-                    stripCartoonArtEl.appendChild(topArtWrap);
-                }
-
-                const isDark = state.theme === 'matte-black' || state.theme === 'film-roll' || state.theme === 'space-cat';
+                const isDottedTheme = Boolean(DOTTED_THEME_STYLES[state.theme]);
+                const isDark = state.theme === 'matte-black' || state.theme === 'film-roll' || state.theme === 'dots-noir';
                 const isCheckered = state.theme === 'checkered';
 
                 state.photos.forEach((photoUrl, idx) => {
@@ -1452,14 +1514,13 @@
                     frameSlot.className = `relative aspect-[4/3] overflow-hidden rounded-[3px] flex items-center justify-center transition cursor-pointer ${
                         isSelected
                             ? 'ring-2 ring-rose-500'
-                            : isCartoonTheme
-                                ? 'border-2 border-white/90 shadow-sm bg-black/10'
+                            : isDottedTheme
+                                ? 'border-2 border-white/95 shadow-sm bg-black/10'
                                 : isDark
                                     ? 'bg-zinc-800/90 border border-zinc-700/70'
                                     : 'bg-zinc-200/90 border border-zinc-300/80'
                     }`;
 
-                    // Tap slot on strip preview to select or swap
                     frameSlot.addEventListener('click', () => {
                         if (state.selectedSlotIndex === null) {
                             state.selectedSlotIndex = idx;
@@ -1488,11 +1549,16 @@
                     stripPhotosGridEl.appendChild(frameSlot);
                 });
 
-                // Caption & Date Styling
                 const footerEl = document.getElementById('strip-footer');
                 footerEl.className = isCheckered
                     ? 'relative z-10 mt-3 py-1.5 px-2 bg-white/95 rounded text-center flex flex-col items-center justify-center'
-                    : 'relative z-10 mt-3 pt-0.5 text-center flex flex-col items-center justify-center';
+                    : isDottedTheme
+                        ? 'relative z-10 mt-3 py-1.5 px-2.5 bg-white/90 rounded-md shadow-xs text-center flex flex-col items-center justify-center'
+                        : 'relative z-10 mt-3 pt-0.5 text-center flex flex-col items-center justify-center';
+
+                if (state.theme === 'dots-noir') {
+                    footerEl.className = 'relative z-10 mt-3 py-1.5 px-2.5 bg-zinc-950/90 border border-amber-300/20 rounded-md text-center flex flex-col items-center justify-center';
+                }
 
                 previewCaptionEl.className = `${state.fontClass} ${
                     state.fontClass === 'font-handwriting' ? 'text-2xl' : 'text-sm uppercase tracking-wider'
@@ -1504,16 +1570,6 @@
                     previewDateEl.textContent = state.dateText;
                 } else {
                     previewDateEl.classList.add('hidden');
-                }
-
-                // Append Bottom Cartoon Character Artwork below caption
-                const existingBottomArt = footerEl.querySelector('.cartoon-bottom-art');
-                if (existingBottomArt) existingBottomArt.remove();
-                if (cartoonArt && cartoonArt.bottomSvg) {
-                    const bottomArtWrap = document.createElement('div');
-                    bottomArtWrap.className = 'cartoon-bottom-art w-full -mx-1 mt-1 -mb-1 pointer-events-none select-none';
-                    bottomArtWrap.innerHTML = cartoonArt.bottomSvg;
-                    footerEl.appendChild(bottomArtWrap);
                 }
 
                 renderStickers();
@@ -1540,10 +1596,14 @@
                     itemEl.style.touchAction = 'none';
 
                     if (st.kind === 'buddy') {
-                        itemEl.className = `pointer-events-auto absolute w-10 h-10 sm:w-11 sm:h-11 drop-shadow-md select-none cursor-grab active:cursor-grabbing rounded-full ${
+                        itemEl.className = `pointer-events-auto absolute w-12 h-12 sm:w-14 sm:h-14 drop-shadow-md select-none cursor-grab active:cursor-grabbing rounded-xl ${
                             isSelected ? 'ring-2 ring-rose-500 ring-offset-2 ring-offset-transparent bg-white/15' : ''
                         }`;
-                        itemEl.innerHTML = BUDDY_SVGS[st.value] || '';
+                        const fallbackSrc = svgToDataUri(BUDDY_SVGS[st.value] || '');
+                        const stickerSrc = CUTOUT_STICKER_URLS[st.value] || fallbackSrc;
+                        itemEl.innerHTML = `<img src="${stickerSrc}" alt="${st.value}" class="w-full h-full object-contain pointer-events-none">`;
+                        const stickerImgEl = itemEl.querySelector('img');
+                        stickerImgEl.onerror = () => { stickerImgEl.src = fallbackSrc; };
                     } else {
                         itemEl.className = `pointer-events-auto absolute text-2xl sm:text-[26px] leading-none drop-shadow-md select-none cursor-grab active:cursor-grabbing p-1 rounded-lg ${
                             isSelected ? 'ring-2 ring-rose-500 bg-white/15' : ''
@@ -1551,7 +1611,6 @@
                         itemEl.textContent = st.value;
                     }
 
-                    // Pointer drag-and-drop & tap-to-select (works on both mobile touch & desktop mouse)
                     itemEl.addEventListener('pointerdown', (e) => {
                         e.stopPropagation();
                         state.selectedStickerId = st.id;
@@ -1676,7 +1735,6 @@
             // ==========================================
             // 9. CUSTOMIZATION EVENT LISTENERS
             // ==========================================
-            // Layout (1x4 vs 2x2)
             document.querySelectorAll('.layout-btn').forEach(btn => {
                 btn.addEventListener('click', () => {
                     state.layout = btn.dataset.layout;
@@ -1688,7 +1746,6 @@
                 });
             });
 
-            // Frame Themes (Both Cartoon & Classic selectors)
             document.querySelectorAll('.theme-btn').forEach(btn => {
                 btn.addEventListener('click', () => {
                     state.theme = btn.dataset.theme;
@@ -1702,7 +1759,6 @@
                 });
             });
 
-            // Caption & Date Inputs
             inputCaptionEl.addEventListener('input', (e) => {
                 state.caption = e.target.value;
                 renderStripPreview();
@@ -1719,7 +1775,6 @@
                 renderStripPreview();
             });
 
-            // Font Style Selector
             document.querySelectorAll('.font-btn').forEach(btn => {
                 btn.addEventListener('click', () => {
                     state.fontClass = btn.dataset.font;
@@ -1733,7 +1788,6 @@
                 });
             });
 
-            // Sticker & Cartoon Buddy Add & Clear
             function addStickerToStrip(kind, value) {
                 const baseAnchor = STICKER_ANCHORS[state.stickers.length % STICKER_ANCHORS.length];
                 const jitterX = ((state.stickers.length * 7) % 14) - 5;
@@ -1742,8 +1796,8 @@
                     id: Date.now() + Math.random(),
                     kind,
                     value,
-                    xPct: Math.max(6, Math.min(94, baseAnchor.x + 6 + jitterX)),
-                    yPct: Math.max(5, Math.min(95, baseAnchor.y + 4 + jitterY)),
+                    xPct: Math.max(6, Math.min(94, baseAnchor.x + jitterX)),
+                    yPct: Math.max(5, Math.min(95, baseAnchor.y + jitterY)),
                     rot: baseAnchor.rot,
                     scale: 1
                 };
@@ -1770,7 +1824,6 @@
                 renderStickers();
             });
 
-            // Sound Toggle
             document.getElementById('btn-sound').addEventListener('click', () => {
                 state.soundEnabled = !state.soundEnabled;
                 document.getElementById('icon-sound-on').classList.toggle('hidden', !state.soundEnabled);
@@ -1778,7 +1831,6 @@
                 showToast(state.soundEnabled ? 'Sound effects ON' : 'Sound effects OFF');
             });
 
-            // Reset / Start Over
             document.getElementById('btn-reset').addEventListener('click', () => {
                 if (state.isCapturingSequence) return;
                 state.photos = [null, null, null, null];
@@ -1807,15 +1859,15 @@
 
             async function generateCompositeCanvas() {
                 const isGrid = state.layout === 'grid';
-                const isCartoonTheme = Boolean(CARTOON_THEME_ART[state.theme]);
-                const cartoonArt = CARTOON_THEME_ART[state.theme];
+                const dottedStyle = DOTTED_THEME_STYLES[state.theme];
+                const isDottedTheme = Boolean(dottedStyle);
 
                 const photoW = isGrid ? 540 : 600;
                 const photoH = isGrid ? 405 : 450;
                 const gap = 28;
                 const padSide = state.theme === 'film-roll' ? 68 : 42;
-                const padTop = isCartoonTheme ? 168 : 42;
-                const footerH = isCartoonTheme ? 235 : 145;
+                const padTop = 42;
+                const footerH = 145;
 
                 const cols = isGrid ? 2 : 1;
                 const rows = isGrid ? 2 : 4;
@@ -1825,53 +1877,14 @@
                 canvas.height = padTop + rows * photoH + (rows - 1) * gap + footerH;
                 const ctx = canvas.getContext('2d');
 
-                // Draw Theme Background
-                if (state.theme === 'kawaii-bear') {
-                    const grad = ctx.createLinearGradient(0, 0, 0, canvas.height);
-                    grad.addColorStop(0, '#fff5eb');
-                    grad.addColorStop(1, '#fde6d2');
-                    ctx.fillStyle = grad;
+                if (dottedStyle) {
+                    ctx.fillStyle = dottedStyle.bg;
                     ctx.fillRect(0, 0, canvas.width, canvas.height);
-                    ctx.fillStyle = '#f5c7a3';
-                    for (let y = 18; y < canvas.height; y += 36) {
-                        for (let x = 18; x < canvas.width; x += 36) {
+                    ctx.fillStyle = dottedStyle.dot;
+                    for (let y = 14; y < canvas.height; y += dottedStyle.spacing) {
+                        for (let x = 14; x < canvas.width; x += dottedStyle.spacing) {
                             ctx.beginPath();
-                            ctx.arc(x, y, 2.5, 0, Math.PI * 2);
-                            ctx.fill();
-                        }
-                    }
-                } else if (state.theme === 'space-cat') {
-                    const grad = ctx.createRadialGradient(canvas.width * 0.25, canvas.height * 0.15, 20, canvas.width * 0.5, canvas.height * 0.5, canvas.height * 0.85);
-                    grad.addColorStop(0, '#262b5c');
-                    grad.addColorStop(0.65, '#111536');
-                    grad.addColorStop(1, '#090b1f');
-                    ctx.fillStyle = grad;
-                    ctx.fillRect(0, 0, canvas.width, canvas.height);
-                } else if (state.theme === 'dino-pals') {
-                    const grad = ctx.createLinearGradient(0, 0, 0, canvas.height);
-                    grad.addColorStop(0, '#e8f8ed');
-                    grad.addColorStop(1, '#c8edd4');
-                    ctx.fillStyle = grad;
-                    ctx.fillRect(0, 0, canvas.width, canvas.height);
-                    ctx.fillStyle = '#97d6ac';
-                    for (let y = 20; y < canvas.height; y += 40) {
-                        for (let x = 20; x < canvas.width; x += 40) {
-                            ctx.beginPath();
-                            ctx.arc(x, y, 2.8, 0, Math.PI * 2);
-                            ctx.fill();
-                        }
-                    }
-                } else if (state.theme === 'frog-berry') {
-                    const grad = ctx.createLinearGradient(0, 0, 0, canvas.height);
-                    grad.addColorStop(0, '#ffe8ee');
-                    grad.addColorStop(1, '#ffd0dc');
-                    ctx.fillStyle = grad;
-                    ctx.fillRect(0, 0, canvas.width, canvas.height);
-                    ctx.fillStyle = '#f7a3b8';
-                    for (let y = 16; y < canvas.height; y += 32) {
-                        for (let x = 16; x < canvas.width; x += 32) {
-                            ctx.beginPath();
-                            ctx.arc(x, y, 2.5, 0, Math.PI * 2);
+                            ctx.arc(x, y, dottedStyle.radius, 0, Math.PI * 2);
                             ctx.fill();
                         }
                     }
@@ -1907,17 +1920,6 @@
                     ctx.fillRect(0, 0, canvas.width, canvas.height);
                 }
 
-                // Draw Cartoon Theme Header Artwork
-                if (cartoonArt) {
-                    const topImg = await loadImageAsync(svgToDataUri(cartoonArt.topSvg));
-                    if (topImg) {
-                        const artW = canvas.width - 36;
-                        const artH = (66 / 240) * artW;
-                        ctx.drawImage(topImg, 18, 12, artW, artH);
-                    }
-                }
-
-                // Draw Each of the 4 Photos
                 const loadedImages = await Promise.all(state.photos.map(loadImageAsync));
 
                 loadedImages.forEach((img, idx) => {
@@ -1927,7 +1929,7 @@
                     const y = padTop + row * (photoH + gap);
 
                     ctx.save();
-                    if (isCartoonTheme) {
+                    if (isDottedTheme) {
                         ctx.fillStyle = '#ffffff';
                         ctx.fillRect(x - 5, y - 5, photoW + 10, photoH + 10);
                     }
@@ -1948,7 +1950,7 @@
                         }
                         ctx.drawImage(img, dx, dy, drawW, drawH);
                     } else {
-                        ctx.fillStyle = (state.theme === 'matte-black' || state.theme === 'film-roll' || state.theme === 'space-cat') ? '#27272a' : '#e4e4e7';
+                        ctx.fillStyle = (state.theme === 'matte-black' || state.theme === 'film-roll' || state.theme === 'dots-noir') ? '#27272a' : '#e4e4e7';
                         ctx.fillRect(x, y, photoW, photoH);
                         ctx.fillStyle = '#71717a';
                         ctx.font = 'bold 26px Inter, sans-serif';
@@ -1959,26 +1961,26 @@
                     ctx.restore();
                 });
 
-                // Draw Footer Caption & Date
                 const footerTop = padTop + rows * photoH + (rows - 1) * gap;
                 if (state.theme === 'checkered') {
                     ctx.fillStyle = 'rgba(255, 255, 255, 0.95)';
                     ctx.beginPath();
                     ctx.roundRect(padSide, footerTop + 20, canvas.width - padSide * 2, footerH - 36, 12);
                     ctx.fill();
+                } else if (isDottedTheme) {
+                    ctx.fillStyle = state.theme === 'dots-noir' ? 'rgba(9, 9, 11, 0.9)' : 'rgba(255, 255, 255, 0.9)';
+                    ctx.beginPath();
+                    ctx.roundRect(padSide, footerTop + 20, canvas.width - padSide * 2, footerH - 36, 12);
+                    ctx.fill();
                 }
 
                 const textColors = {
-                    'kawaii-bear': '#5c361a',
-                    'space-cat': '#fde68a',
-                    'dino-pals': '#14532d',
-                    'frog-berry': '#881337',
                     'matte-black': '#f4f4f5',
                     'pastel-pink': '#4c0519',
                     'vintage-cream': '#3d3124',
                     'film-roll': '#fcd34d'
                 };
-                ctx.fillStyle = textColors[state.theme] || '#18181b';
+                ctx.fillStyle = dottedStyle ? dottedStyle.text : (textColors[state.theme] || '#18181b');
 
                 const fontMap = {
                     'font-handwriting': 'bold 54px "Caveat", cursive',
@@ -1991,9 +1993,7 @@
                 ctx.textAlign = 'center';
                 ctx.textBaseline = 'middle';
 
-                const centerY = isCartoonTheme
-                    ? footerTop + 56
-                    : footerTop + (state.showDate && state.dateText ? footerH * 0.42 : footerH * 0.52);
+                const centerY = footerTop + (state.showDate && state.dateText ? footerH * 0.42 : footerH * 0.52);
 
                 if (state.caption.trim()) {
                     ctx.fillText(state.caption, canvas.width / 2, centerY);
@@ -2006,17 +2006,6 @@
                     ctx.globalAlpha = 1;
                 }
 
-                // Draw Cartoon Theme Footer Artwork
-                if (cartoonArt && cartoonArt.bottomSvg) {
-                    const bottomImg = await loadImageAsync(svgToDataUri(cartoonArt.bottomSvg));
-                    if (bottomImg) {
-                        const artW = canvas.width - 36;
-                        const artH = (42 / 240) * artW;
-                        ctx.drawImage(bottomImg, 18, canvas.height - artH - 8, artW, artH);
-                    }
-                }
-
-                // Draw Stickers & Cartoon Buddies onto high-res Canvas
                 for (const st of state.stickers) {
                     const sx = (st.xPct / 100) * canvas.width;
                     const sy = (st.yPct / 100) * canvas.height;
@@ -2026,10 +2015,11 @@
                     ctx.rotate((st.rot * Math.PI) / 180);
                     ctx.scale(scale, scale);
 
-                    if (st.kind === 'buddy' && BUDDY_SVGS[st.value]) {
-                        const buddyImg = await loadImageAsync(svgToDataUri(BUDDY_SVGS[st.value]));
+                    if (st.kind === 'buddy') {
+                        const stickerSrc = CUTOUT_STICKER_URLS[st.value] || (BUDDY_SVGS[st.value] ? svgToDataUri(BUDDY_SVGS[st.value]) : null);
+                        const buddyImg = await loadImageAsync(stickerSrc);
                         if (buddyImg) {
-                            const size = 135;
+                            const size = 155;
                             ctx.drawImage(buddyImg, -size / 2, -size / 2, size, size);
                         }
                     } else {
@@ -2052,13 +2042,11 @@
                 showToast('Downloaded high-res PNG strip!', 'emerald');
             }
 
-            // Desktop Download Handler
             document.getElementById('btn-download-desktop').addEventListener('click', async () => {
                 const canvas = await generateCompositeCanvas();
                 await triggerDownload(canvas);
             });
 
-            // Mobile Native Share / Save to Camera Roll Handler
             document.getElementById('btn-share-mobile').addEventListener('click', async () => {
                 const canvas = await generateCompositeCanvas();
                 canvas.toBlob(async (blob) => {
@@ -2088,6 +2076,7 @@
             // ==========================================
             // 11. BOOTSTRAP APPLICATION
             // ==========================================
+            initSheetStickers();
             updateUI();
             initCamera();
         });
